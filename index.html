@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nisarga R | AI Engineer & Cybersecurity Developer</title>
+  <meta name="description" content="Portfolio of Nisarga R – AI Engineer and Developer passionate about AI & Cybersecurity, based in Shivamogga, Karnataka." />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-bracket">&lt;</span>NR<span class="brand-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-name">
+        Hi, I'm <span class="gradient-text">Nisarga R</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline">Passionate about AI &amp; Cybersecurity — Building intelligent systems that defend and innovate.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Nisargar983" target="_blank" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/nisarga-r-347463334" target="_blank" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:nisargar983@gmail.com" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb-container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="code-card">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-title">nisarga.py</span>
+          </div>
+          <pre class="code-body"><code><span class="kw">class</span> <span class="cls">Nisarga</span>:
+  role <span class="op">=</span> <span class="str">"AI Engineer"</span>
+  passion <span class="op">=</span> <span class="str">"Cybersecurity"</span>
+  cgpa <span class="op">=</span> <span class="num">9.38</span>
+
+  <span class="kw">def</span> <span class="fn">solve</span>(self, problem):
+    <span class="kw">return</span> ai<span class="op">.</span>innovate(problem)</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <span class="avatar-initials">NR</span>
+            </div>
+            <div class="avatar-badge"><i class="fas fa-shield-halved"></i></div>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-text">
+            I'm <strong>Nisarga R</strong>, a passionate AI Engineer and Developer pursuing a 
+            <strong>B.E. in Information Science &amp; Engineering</strong> at Vidyavardhaka College of Engineering, Mysore 
+            (2024–2028), with a stellar <strong>CGPA of 9.38</strong>.
+          </p>
+          <p class="about-text">
+            My work sits at the intersection of <span class="highlight">Artificial Intelligence</span> and 
+            <span class="highlight">Cybersecurity</span>. I build autonomous systems that can detect, analyze, 
+            and respond to threats in real time — making digital environments safer and smarter.
+          </p>
+          <p class="about-text">
+            Beyond code, I'm a <strong>leader and collaborator</strong> who thrives in hackathon environments, 
+            has led teams in <em>Infothon 6.0</em> and <em>Anveshan</em>, and constantly pushes the boundaries 
+            of what's possible with technology.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">9.38</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Hackathons</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">1+</span>
+              <span class="stat-label">AI Projects</span>
+            </div>
+          </div>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Shivamogga, Karnataka</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>VVCEMysore, 2024–2028</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span>nisargar983@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-briefcase"></i>
+              <span>AI Engineer / Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3 class="skill-cat-title">Programming</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+          <h3 class="skill-cat-title">Web Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML/CSS</span>
+            <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+          <h3 class="skill-cat-title">Database</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+          <h3 class="skill-cat-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-robot"></i> Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-microchip"></i></div>
+          <h3 class="skill-cat-title">IoT & Hardware</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-microchip"></i> Arduino</span>
+            <span class="skill-tag"><i class="fas fa-server"></i> Raspberry Pi</span>
+            <span class="skill-tag"><i class="fas fa-wifi"></i> ESP32</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+          <h3 class="skill-cat-title">Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-icon"><i class="fas fa-people-group"></i></div>
+          <h3 class="skill-cat-title">Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Leadership</span>
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Teamwork</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-shield-halved"></i>
+            </div>
+            <div class="project-badges">
+              <span class="badge badge-status">✓ Completed</span>
+              <span class="badge badge-featured">⭐ Featured</span>
+            </div>
+          </div>
+          <h3 class="project-title">Cyber Defense Agent</h3>
+          <p class="project-short">An autonomous cyber defense system that monitors system activity, detects suspicious behavior in real time, and automatically blocks potential cyber attacks.</p>
+          <div class="project-expand" id="cda-expand">
+            <p class="project-detail">
+              The Autonomous Cyber Defense Agent is an automated cybersecurity monitoring system that analyzes authentication and file access logs to detect abnormal patterns indicating potential attacks. Using rule-based detection and threat classification, the system identifies suspicious activities such as repeated failed login attempts or unauthorized file access. When a threat threshold is reached, the agent automatically triggers defensive responses like account lockouts, access restrictions, and administrator alerts, enabling real-time threat mitigation without manual intervention.
+            </p>
+          </div>
+          <button class="read-more-btn" onclick="toggleExpand('cda-expand', this)">
+            Read More <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">Machine Learning</span>
+          </div>
+          <div class="project-links">
+            <a href="http://10.43.104.149:5000" target="_blank" class="project-btn primary">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <span class="project-btn disabled">
+              <i class="fab fa-github"></i> GitHub N/A
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Wins</span>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Hackathons</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="achievement-card">
+          <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+          <div class="ach-content">
+            <h3 class="ach-title">Infothon 6.0</h3>
+            <p class="ach-desc">Participated and led a team in this prestigious hackathon, demonstrating leadership under pressure and delivering innovative tech solutions.</p>
+            <span class="ach-tag">Hackathon</span>
+            <span class="ach-tag">Leadership</span>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon"><i class="fas fa-medal"></i></div>
+          <div class="ach-content">
+            <h3 class="ach-title">Infothon 5.0</h3>
+            <p class="ach-desc">Competed in Infothon 5.0, gaining hands-on experience in rapid prototyping and collaborative development within tight deadlines.</p>
+            <span class="ach-tag">Hackathon</span>
+            <span class="ach-tag">Innovation</span>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon"><i class="fas fa-star"></i></div>
+          <div class="ach-content">
+            <h3 class="ach-title">Anveshan</h3>
+            <p class="ach-desc">Led a team at Anveshan Hackathon, exploring cutting-edge research-oriented challenges and presenting technically sound solutions.</p>
+            <span class="ach-tag">Hackathon</span>
+            <span class="ach-tag">Research</span>
+            <span class="ach-tag">Leadership</span>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="ach-content">
+            <h3 class="ach-title">Academic Excellence</h3>
+            <p class="ach-desc">Maintaining an outstanding CGPA of <strong>9.38</strong> in B.E. Information Science &amp; Engineering at VVCE, Mysore — consistently among the top performers.</p>
+            <span class="ach-tag">Academic</span>
+            <span class="ach-tag">CGPA 9.38</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Say Hello</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            I'm always open to new opportunities, collaborations, or just a chat about AI and cybersecurity. 
+            Feel free to reach out!
+          </p>
+          <div class="contact-links">
+            <a href="mailto:nisargar983@gmail.com" class="contact-card">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">nisargar983@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/nisarga-r-347463334" target="_blank" class="contact-card">
+              <div class="contact-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">nisarga-r-347463334</span>
+              </div>
+            </a>
+            <a href="https://github.com/Nisargar983" target="_blank" class="contact-card">
+              <div class="contact-icon github"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">Nisargar983</span>
+              </div>
+            </a>
+            <div class="contact-card no-link">
+              <div class="contact-icon location"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Shivamogga, Karnataka</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Let's collaborate!" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-note" id="formNote"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-bracket">&lt;</span>NR<span class="brand-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">© 2025 Nisarga R · Crafted with <span class="heart">♥</span> and Code</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Nisargar983" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/nisarga-r-347463334" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:nisargar983@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
